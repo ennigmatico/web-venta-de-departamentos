@@ -1,0 +1,19 @@
+node_modules/
+.agents/
+.git/
+
+# Local environment and secrets
+config.php
+vps.txt
+tmp_*.txt
+
+# Build and packaging artifacts
+depas-deploy.tar.gz
+depas-github.zip
+*.zip
+*.tar
+*.tar.gz
+
+# Uploaded files
+uploads/apartments/*
+!uploads/apartments/.gitkeep
